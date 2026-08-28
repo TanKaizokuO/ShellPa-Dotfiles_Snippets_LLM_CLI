@@ -41,7 +41,7 @@ A single CLI that manages your dotfiles, remembers your shell commands, and asks
 ### Steps
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/ShellPa.git
+   git clone https://github.com/TanKaizokuO/ShellPa.git
    cd ShellPa
    ```
 2. Create and synchronize a virtual environment using `uv`:
