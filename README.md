@@ -359,3 +359,5 @@ To prevent test runs from modifying your actual `~/.shellpa` configurations or d
 ## License
 
 Licensed under the Apache License, Version 2.0. See the [LICENSE](LICENSE) file for full license text.
+
+More of my projects: [github.com/TanKaizokuO](https://github.com/TanKaizokuO)
