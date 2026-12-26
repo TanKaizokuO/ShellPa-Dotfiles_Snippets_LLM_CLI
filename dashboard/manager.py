@@ -95,6 +95,13 @@ def gather_stats() -> Dict[str, Any]:
     except Exception:
         stats["ai_cache"] = "—"
 
+    # 5. AI Model Stats
+    try:
+        from shellpa.ai.manager import _get_model
+        stats["ai_model"] = _get_model()
+    except Exception:
+        stats["ai_model"] = "—"
+
     return stats
 
 
@@ -123,6 +130,7 @@ def render_header(stats: Dict[str, Any]) -> Panel:
     table.add_row(" Dotfiles:   ", f"{stats['dotfiles']} ")
     table.add_row(" Last Sync:  ", f"{stats['last_sync']} ")
     table.add_row(" AI Cache:   ", f"{stats['ai_cache']} ")
+    table.add_row(" AI Model:   ", f"{stats['ai_model']} ")
 
     return Panel(
         table,
